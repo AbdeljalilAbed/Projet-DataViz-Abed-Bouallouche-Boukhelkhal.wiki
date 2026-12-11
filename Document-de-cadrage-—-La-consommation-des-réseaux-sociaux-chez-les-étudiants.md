@@ -45,7 +45,7 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 | **Intérêt principal** | Jeu propre, directement exploitable, combinant usage, bien-être, vie sociale et études ; permet les trois tâches sans fusion obligatoire |
 | **Limites identifiées** | voir ci-dessous |
  
-**Limites à documenter honnêtement dans le projet :**
+**Limites dans le projet :**
  
 1. **Données auto-déclarées** : sommeil, usage, santé mentale et « addiction » sont déclarés, donc sujets aux biais de mémoire et de désirabilité sociale.
 2. **Corrélation ≠ causalité** : les corrélations sont très fortes (ex. ≈ −0,95 entre `Mental_Health_Score` et `Addicted_Score`, ≈ +0,83 entre usage et `Addicted_Score`). Ces valeurs sont inhabituellement élevées pour des données d'enquête : nous devons présenter ces résultats comme des **associations observées dans cet échantillon**, sans affirmer d'effet causal, et nous interroger sur la méthode de collecte (échantillon possiblement construit ou lissé).
@@ -57,20 +57,50 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 5. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
 6. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
  
+## 3.2 Sources complémentaires : nos propres données et celles de nos proches
+ 
+Nous souhaitons **collecter nos propres données personnelles ainsi que celles de nos amis et de nos familles**, en reprenant la structure du jeu principal (mêmes variables, mêmes échelles) afin de pouvoir les **comparer et les fusionner** avec `SSMAddiction.csv`.
+ 
+| Élément | Détail |
+|---------|--------|
+| **Intérêt principal** | Ajouter des données **que nous maîtrisons** (protocole, définitions, collecte) et issues de notre entourage ; comparer notre situation à celle de l'échantillon ; donner au projet une dimension concrète et personnelle ; inclure des profils (âge, pays de résidence) que le jeu principal couvre mal |
+| **Mode de collecte** | Questionnaire en ligne court (formulaire type Google Forms / Framaforms), reprenant les 12 variables utiles du CSV (âge, genre, niveau d'études, pays, usage quotidien, plateforme principale, sommeil, santé mentale, conflits, score d'addiction, statut relationnel, impact académique) |
+| **Limites** | **Échantillon de convenance** (réseau personnel, donc non représentatif et probablement de petite taille) ; **biais de désirabilité** et de proximité (on répond à des proches) ; **hétérogénéité** possible des profils (amis et familles ne sont pas tous étudiants) ; **auto-déclaration** comme pour le jeu principal ; échelles à harmoniser (score d'addiction, santé mentale) |
+| **Questions éthiques et RGPD** | Données sensibles (santé mentale, vie personnelle) : **consentement explicite**, participation **volontaire**, collecte **anonyme** (pas de nom, pas d'adresse e-mail, pas de date de naissance exacte), regroupement des pays rares, possibilité de retrait, aucune donnée nominative publiée dans le dépôt public |
+ 
+**Fusion avec le jeu principal :**
+- Harmonisation des noms de colonnes et des modalités (mêmes libellés de plateformes, de pays et de niveaux d'études).
+- Ajout d'une colonne `Source` (`Kaggle` / `Collecte_perso`) pour **toujours distinguer visuellement** les deux populations dans les graphiques, et ne jamais les mélanger silencieusement.
+- Les données collectées servent à **compléter et mettre en perspective**, pas à remplacer le jeu principal.
+ 
+**Autres sources de contexte (optionnelles) :** contours géographiques des pays (GeoJSON / TopoJSON, ex. Natural Earth) pour la carte D3, avec jointure sur le code ISO ; harmonisation des noms de pays (« USA », « UK »…).
+ 
+### 3.3 Fusion et plan de secours
+ 
+- **Fusion** : avec nos données collectées (colonne `Source` pour les distinguer) et avec les contours géographiques (jointure sur le code ISO du pays).
+- **Si la collecte auprès de nos proches est insuffisante** (trop peu de réponses) ou jugée inexploitable : on la présente comme une **comparaison qualitative limitée** (ou on l'écarte) et le projet repose sur le jeu principal seul.
+- **Données manquantes / inexploitables** : le jeu principal ne contient pas de valeurs manquantes. En cas de problème sur une source complémentaire, **on se limite au jeu principal**, qui suffit à lui seul pour T1, T2 et T3.
+- **Pays à faible effectif** : regroupement par **grande région** (Europe, Amérique du Nord, Asie, etc.) ou catégorie « Autres », avec affichage systématique de l'effectif (*n*) et mise en garde visuelle quand *n* est trop faible.
+- **Plateformes à faible effectif** : regroupement en « Autres » ou affichage grisé avec avertissement.
+- **Si le jeu s'avérait finalement inexploitable** (problème de fiabilité ou de licence) : bascule vers un jeu d'enquête similaire sur Kaggle ou data.gouv.fr sur l'usage des écrans/réseaux chez les jeunes, en conservant les mêmes tâches.
+ 
+---
  
 ## 4. Travaux connexes et inspirations
  
-> ⚠️ *À compléter / vérifier par le groupe : liens, dates et captures d'écran au moment de la rédaction finale du Wiki.*
- 
 | # | Travail | Points forts | Ce qui peut être amélioré |
 |---|---------|--------------|----------------------------|
-| 1 | **Jeu de données Kaggle « Students' Social Media Addiction »** (la source de notre CSV) et ses notebooks associés | Jeu propre, nombreuses analyses exploratoires déjà publiées (histogrammes, matrices de corrélation, boîtes à moustaches) | Visualisations **statiques**, peu de narration, rarement de mise en garde sur l'échantillon et la causalité ; pas d'interaction pour explorer les profils |
-| 2 | **Our World in Data — pages sur l'usage des réseaux sociaux** | Graphiques interactifs très lisibles, sources et méthodologie explicites, sélection de pays, bonne accessibilité | Population générale et non étudiante ; peu d'indicateurs de bien-être croisés avec l'usage |
-| 3 | **Pew Research Center — « Teens, Social Media and Technology »** | Enquête de référence sur un grand échantillon, résultats présentés avec marges d'erreur et comparaisons par groupe démographique | Visualisations surtout en barres statiques ; peu d'exploration libre ; centré sur les adolescents américains |
-| 4 | **Andreassen et al. (2012), échelle de Bergen d'addiction aux réseaux sociaux (BSMAS)** — article scientifique | Référence pour mesurer l'« addiction » de façon standardisée, ce qui aide à interpréter correctement notre `Addicted_Score` | Article textuel, sans visualisation ; mesure via questionnaire, ce qui renforce la nécessité de rester prudent sur la notion d'addiction |
-| 5 | **Galerie D3 / Observable — coordonnées parallèles, *beeswarm*, *small multiples*** (inspiration technique) | Montrent comment comparer plusieurs variables et plusieurs groupes sur un même écran, avec brushing et liaison entre vues | Souvent des démonstrations techniques sans contexte ni message ; accessibilité (daltonisme, clavier) rarement traitée |
+| 1 | **Students Social Media Usage Dashboard** (Tableau Public, Snehitha Mekhala) — [lien](https://public.tableau.com/app/profile/snehitha.mekhala/viz/StudentsSocialMediaUsageDashboard/SOCIALMEDIAUSAGE) | Tableau de bord centré sur l'usage des réseaux sociaux chez les étudiants, sur un sujet identique au nôtre ; format dashboard familier pour le public visé ; filtres interactifs propres à Tableau | *[À compléter après examen détaillé par le groupe]* Pistes à vérifier : explication des limites de l'échantillon, mise en avant d'un seuil d'usage, lecture guidée pour un public non expert, accessibilité des couleurs |
+| 2 | **Student Social Media Usage, Academic Performance, Sleep and Stress Analysis** (Tableau Public, Karthick V. J.) — [lien](https://public.tableau.com/app/profile/karthick.v.j/viz/StudentSocialMediaUsageAcademicPerformanceSleepandStressAnalysis/Dashboard1) | Met en relation l'usage avec les résultats académiques, le sommeil et le stress, c'est-à-dire des dimensions proches de notre tâche T2 ; approche « analyse » avec plusieurs indicateurs sur un seul tableau de bord | *[À compléter après examen détaillé par le groupe]* Pistes à vérifier : prudence sur la causalité, affichage des effectifs, vues liées entre elles, récit guidé |
+| 3 | **Social Media Addiction Dashboard** (application web hébergée sur Posit Connect Cloud) — [lien](https://019ca108-2c5a-f4a9-1093-cdd4a540d77d.share.connect.posit.cloud/) | Reprend explicitement le même jeu de données ; propose des **indicateurs clés** en tête (nombre d'étudiants, usage quotidien moyen, sommeil moyen, score d'addiction moyen), des graphiques sur la plateforme, le niveau d'études par genre, l'addiction face à la santé mentale et au sommeil, le **score moyen par pays**, avec filtres et table des données filtrées ; **avertit** que le jeu est petit et non représentatif et que les effectifs par pays sont minimes | Se limite surtout à des **moyennes** (le score par pays masque les effectifs très faibles malgré l'avertissement) ; pas de **seuil d'usage** mis en évidence ; peu de narration pour guider un public non expert ; peu de liaison visuelle entre les vues (brushing) |
  
-**Ce que nous en retenons :** des vues **coordonnées** (brushing/filtrage lié) plutôt que des graphiques isolés, un **affichage systématique des effectifs et des limites**, et un **récit guidé** en plus de l'exploration libre.
+> ⚠️ *Les tableaux Tableau Public (n° 1 et 2) se chargent par JavaScript : nous n'avons pas pu les parcourir automatiquement. Les colonnes « points forts / à améliorer » pour ces deux travaux sont déduites de leur titre et doivent être **confirmées et complétées par le groupe** après visite, avec une capture d'écran de chacun.*
+ 
+**Ce que nous en retenons :**
+- Les tableaux de bord existants sont principalement des **vues d'ensemble à base de moyennes** ; nous voulons montrer en plus **où se situe le seuil d'usage** (T2) et **comment les profils se différencient** (T3).
+- Comme le tableau de bord n° 3, nous **affichons clairement les limites** du jeu (échantillon petit, non représentatif), mais en allant plus loin : effectifs (*n*) toujours visibles et regroupement des pays rares.
+- Notre **valeur ajoutée** : l'intégration de **données collectées auprès de nos proches** (section 3.2), comparées visuellement au jeu principal.
+- Des **vues coordonnées** (filtrage lié) et un **récit guidé** en complément de l'exploration libre.
  
 
  
