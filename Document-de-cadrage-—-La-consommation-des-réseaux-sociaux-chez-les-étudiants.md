@@ -132,43 +132,7 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
  
 ## 6. Esquisses initiales
  
-> 📎 *Insérer ici vos esquisses papier (photo) ou maquettes numériques (Figma, etc.) : `![Esquisse 1](images/esquisse-1.jpg)`.*
-> Voici des **pistes de conception** (schémas ci-dessous) à traduire en esquisses.
- 
-### Piste A — Tableau de bord à vues coordonnées (exploration libre)
- 
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│  Réseaux sociaux & étudiants          [Niveau ▾] [Genre ▾] [Région ▾]│
-├───────────────────────────┬──────────────────────────────────────────┤
-│ (T1) Classement           │ (T2) Nuage de points                     │
-│ des plateformes           │ Usage (h/jour) × Sommeil (h)             │
-│ ▇▇▇▇▇▇▇▇ WhatsApp         │   couleur = impact académique (oui/non)  │
-│ ▇▇▇▇▇▇▇  Snapchat         │   ·· ·:·:. . .  ← sélection par brushing │
-│ ▇▇▇▇▇▇   TikTok           │                                          │
-│ ▇▇▇▇▇    Instagram        │  + courbe : % d'impact académique        │
-│ (barre = score d'addiction│    par tranche d'usage                   │
-│  moyen ; n affiché)       │                                          │
-├───────────────────────────┴──────────────────────────────────────────┤
-│ (T3) Profils : carte du monde (ou barres par région) + comparaison   │
-│ par niveau d'études / statut relationnel                             │
-└──────────────────────────────────────────────────────────────────────┘
-```
-*Interaction : le choix d'une plateforme, d'un filtre ou d'une zone sélectionnée met à jour toutes les vues (brushing & linking).*
- 
-### Piste B — Récit guidé (*scrollytelling*)
- 
-```
- Étape 1  « Combien de temps ? »      → distribution de l'usage quotidien
- Étape 2  « Sur quelles plateformes ? » → classement des plateformes
- Étape 3  « Qu'est-ce que ça change ? » → usage × sommeil / santé mentale
- Étape 4  « Où est le seuil ? »         → % d'impact académique par tranche
- Étape 5  « À vous d'explorer »         → bascule vers le tableau de bord (piste A)
-```
- 
-### Piste C — Coordonnées parallèles
- 
-Un axe par variable (usage, sommeil, santé mentale, conflits, score d'addiction), une ligne par étudiant, coloriée selon la plateforme ou l'impact académique ; sélection d'une plage sur un axe pour isoler un profil. *Avantage : vue d'ensemble des relations entre variables ; risque : lisibilité avec 705 lignes (à tester avec transparence, agrégation ou échantillonnage).*
+
  
 ### Choix technique provisoire (à valider)
  
