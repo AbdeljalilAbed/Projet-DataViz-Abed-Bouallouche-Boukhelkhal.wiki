@@ -94,13 +94,7 @@ Nous souhaitons **collecter nos propres données personnelles ainsi que celles d
 | 2 | **Student Social Media Usage, Academic Performance, Sleep and Stress Analysis** (Tableau Public, Karthick V. J.) — [lien](https://public.tableau.com/app/profile/karthick.v.j/viz/StudentSocialMediaUsageAcademicPerformanceSleepandStressAnalysis/Dashboard1) | Met en relation l'usage avec les résultats académiques, le sommeil et le stress, c'est-à-dire des dimensions proches de notre tâche T2 ; approche « analyse » avec plusieurs indicateurs sur un seul tableau de bord | *[À compléter après examen détaillé par le groupe]* Pistes à vérifier : prudence sur la causalité, affichage des effectifs, vues liées entre elles, récit guidé |
 | 3 | **Social Media Addiction Dashboard** (application web hébergée sur Posit Connect Cloud) — [lien](https://019ca108-2c5a-f4a9-1093-cdd4a540d77d.share.connect.posit.cloud/) | Reprend explicitement le même jeu de données ; propose des **indicateurs clés** en tête (nombre d'étudiants, usage quotidien moyen, sommeil moyen, score d'addiction moyen), des graphiques sur la plateforme, le niveau d'études par genre, l'addiction face à la santé mentale et au sommeil, le **score moyen par pays**, avec filtres et table des données filtrées ; **avertit** que le jeu est petit et non représentatif et que les effectifs par pays sont minimes | Se limite surtout à des **moyennes** (le score par pays masque les effectifs très faibles malgré l'avertissement) ; pas de **seuil d'usage** mis en évidence ; peu de narration pour guider un public non expert ; peu de liaison visuelle entre les vues (brushing) |
  
-> ⚠️ *Les tableaux Tableau Public (n° 1 et 2) se chargent par JavaScript : nous n'avons pas pu les parcourir automatiquement. Les colonnes « points forts / à améliorer » pour ces deux travaux sont déduites de leur titre et doivent être **confirmées et complétées par le groupe** après visite, avec une capture d'écran de chacun.*
- 
-**Ce que nous en retenons :**
-- Les tableaux de bord existants sont principalement des **vues d'ensemble à base de moyennes** ; nous voulons montrer en plus **où se situe le seuil d'usage** (T2) et **comment les profils se différencient** (T3).
-- Comme le tableau de bord n° 3, nous **affichons clairement les limites** du jeu (échantillon petit, non représentatif), mais en allant plus loin : effectifs (*n*) toujours visibles et regroupement des pays rares.
-- Notre **valeur ajoutée** : l'intégration de **données collectées auprès de nos proches** (section 3.2), comparées visuellement au jeu principal.
-- Des **vues coordonnées** (filtrage lié) et un **récit guidé** en complément de l'exploration libre.
+
  
 
  
