@@ -57,22 +57,6 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 5. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
 6. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
  
-### 3.2 Sources complémentaires envisagées (optionnelles)
- 
-| Source | Intérêt | Limites |
-|--------|---------|---------|
-| **Our World in Data — temps passé sur les réseaux sociaux par pays** (à vérifier lors de la phase de collecte) | Donne un contexte national pour situer l'échantillon (ex. comparer l'usage moyen des étudiants du jeu à la moyenne nationale) | Population générale, pas étudiante ; définitions et années variables selon les pays |
-| **GeoJSON / TopoJSON des pays** (ex. Natural Earth) | Nécessaire pour une carte du monde dans D3 | Harmonisation des noms de pays (« USA », « UK »…) avec les codes ISO à faire à la main |
- 
-### 3.3 Fusion et plan de secours
- 
-- **Fusion** : uniquement avec les contours géographiques (jointure sur le code ISO du pays) et, si le temps le permet, avec la source de contexte national.
-- **Données manquantes / inexploitables** : le jeu principal ne contient pas de valeurs manquantes. En cas de problème sur une source complémentaire, **on se limite au jeu principal**, qui suffit à lui seul pour T1, T2 et T3.
-- **Pays à faible effectif** : regroupement par **grande région** (Europe, Amérique du Nord, Asie, etc.) ou catégorie « Autres », avec affichage systématique de l'effectif (*n*) et mise en garde visuelle quand *n* est trop faible.
-- **Plateformes à faible effectif** : regroupement en « Autres » ou affichage grisé avec avertissement.
-- **Si le jeu s'avérait finalement inexploitable** (problème de fiabilité ou de licence) : bascule vers un jeu d'enquête similaire sur Kaggle ou data.gouv.fr sur l'usage des écrans/réseaux chez les jeunes, en conservant les mêmes tâches.
- 
----
  
 ## 4. Travaux connexes et inspirations
  
