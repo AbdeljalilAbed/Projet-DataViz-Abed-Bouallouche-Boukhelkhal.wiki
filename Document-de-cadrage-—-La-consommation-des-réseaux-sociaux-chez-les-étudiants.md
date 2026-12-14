@@ -51,9 +51,9 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 2. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
 3. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
  
-## 3.2 Sources complémentaires : nos propres données et celles de nos proches
+## 3.2 Sources complémentaires : 
  
-Nous souhaitons **collecter nos propres données personnelles ainsi que celles de nos amis et de nos familles**, en reprenant la structure du jeu principal (mêmes variables, mêmes échelles) afin de pouvoir les **comparer et les fusionner** avec `SSMAddiction.csv`.
+Nous souhaitons **collecter nos propres données personnelles ainsi que celles de nos amis**, en reprenant la structure du jeu principal (mêmes variables, mêmes échelles) afin de pouvoir les **comparer et les fusionner** avec `SSMAddiction.csv`.
  
 | Élément | Détail |
 |---------|--------|
