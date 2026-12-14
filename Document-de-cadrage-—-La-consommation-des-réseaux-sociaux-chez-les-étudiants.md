@@ -115,11 +115,7 @@ Nous souhaitons **collecter nos propres données personnelles ainsi que celles d
  
 | # | Travail | Points forts | Ce qui peut être amélioré |
 |---|---------|--------------|----------------------------|
-| 1 | **Students Social Media Usage Dashboard** (Tableau Public, Snehitha Mekhala) — [lien](https://public.tableau.com/app/profile/snehitha.mekhala/viz/StudentsSocialMediaUsageDashboard/SOCIALMEDIAUSAGE) | Tableau de bord centré sur l'usage des réseaux sociaux chez les étudiants, sur un sujet identique au nôtre ; format dashboard familier pour le public visé ; filtres interactifs propres à Tableau | - le nombre total d'étudiants n'est pas précisé, il serait utile de l'afficher.
-- sur la carte, la signification du student id affiché n'est pas claire, il serait plus pertinent d'afficher le nombre d'étudiants par pays pour mieux interpréter les moyennes.
-- dans le nuage de points, plusieurs points se chevauchent, on pourrait ajouter de la transparence pour mieux voir tous les points. 
--le score de santé mentale n'est pas expliqué, il faudrait préciser son échelle et comment il est calculé
-- dans le diagramme circulaire, les valeurs de l'âge et du score d'addiction sont difficiles à interpréter, il faudrait préciser ce qu'elles représentent |
+| 1 | **Students Social Media Usage Dashboard** (Tableau Public, Snehitha Mekhala) — [lien](https://public.tableau.com/app/profile/snehitha.mekhala/viz/StudentsSocialMediaUsageDashboard/SOCIALMEDIAUSAGE) | Tableau de bord centré sur l'usage des réseaux sociaux chez les étudiants, sur un sujet identique au nôtre ; format dashboard familier pour le public visé ; filtres interactifs propres à Tableau |  |
 | 2 | **Student Social Media Usage, Academic Performance, Sleep and Stress Analysis** (Tableau Public, Karthick V. J.) — [lien](https://public.tableau.com/app/profile/karthick.v.j/viz/StudentSocialMediaUsageAcademicPerformanceSleepandStressAnalysis/Dashboard1) | Met en relation l'usage avec les résultats académiques, le sommeil et le stress, c'est-à-dire des dimensions proches de notre tâche T2 ; approche « analyse » avec plusieurs indicateurs sur un seul tableau de bord | |
 | 3 | **Social Media Addiction Dashboard** (application web hébergée sur Posit Connect Cloud) — [lien](https://019ca108-2c5a-f4a9-1093-cdd4a540d77d.share.connect.posit.cloud/) | Reprend explicitement le même jeu de données ; propose des **indicateurs clés** en tête (nombre d'étudiants, usage quotidien moyen, sommeil moyen, score d'addiction moyen), des graphiques sur la plateforme, le niveau d'études par genre, l'addiction face à la santé mentale et au sommeil, le **score moyen par pays**, avec filtres et table des données filtrées ; **avertit** que le jeu est petit et non représentatif et que les effectifs par pays sont minimes | Se limite surtout à des **moyennes** (le score par pays masque les effectifs très faibles malgré l'avertissement) ; pas de **seuil d'usage** mis en évidence ; peu de narration pour guider un public non expert ; peu de liaison visuelle entre les vues (brushing) |
  
@@ -157,6 +153,53 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
 ---
  
 ## 6. Esquisses initiales
+L'idée est de construire un tableau de bord composé de trois vues principales, chacune correspondant à une tâche définie dans votre cahier des charges.
+<img width="1536" height="1061" alt="Equisse" src="https://github.com/user-attachments/assets/c7905a9a-3705-4149-ad60-6e6c84c67128" />
+
+
+## Description des trois vues
+
+### Vue 1 — Quelle plateforme ?
+
+**T1 · Comparer / Classer**
+
+Cette première vue permet de comparer les différentes plateformes sociales et d'identifier celles qui présentent les scores moyens d'addiction les plus élevés.
+
+- Graphique en barres horizontales.
+- Classement des plateformes selon le score moyen d'addiction.
+- Indicateur complémentaire : temps quotidien moyen.
+- Affichage de l'effectif `n` pour chaque plateforme.
+- Regroupement des plateformes ayant peu d'observations dans la catégorie « Autres ».
+
+**Interaction :** cliquer sur une plateforme pour filtrer les deux autres visualisations et explorer les résultats correspondants.
+
+### Vue 2 — À partir de combien d'heures ?
+
+**T2 · Identifier une tendance**
+
+Cette deuxième vue cherche à identifier les associations entre le temps quotidien passé sur les réseaux sociaux, la qualité du sommeil et l'impact académique déclaré.
+
+- Graphique combiné :
+  - Courbe : sommeil moyen selon les heures d'utilisation.
+  - Barres : pourcentage d'étudiants déclarant un impact académique.
+- Tranches d'utilisation : ≤ 2 h, 2–3 h, 3–4 h, 4–5 h et plus de 5 h.
+- Infobulles présentant les valeurs exactes et les effectifs.
+
+**Interaction :** sélectionner une tranche horaire pour explorer les profils concernés et actualiser les autres visualisations.
+
+### Vue 3 — Quels profils ?
+
+**T3 · Filtrer / Segmenter**
+
+Cette troisième vue permet d'identifier les différences entre les profils d'étudiants en fonction de leurs caractéristiques démographiques et sociales.
+
+- Heatmap croisant le niveau d'études et le genre.
+- Indicateurs : score moyen d'addiction et nombre moyen de conflits.
+- Filtres : pays/région, niveau d'études, genre et statut relationnel.
+
+**Interaction :** sélectionner une catégorie pour comparer les différents profils et observer les variations des indicateurs.
+
+ 
  
 
  
