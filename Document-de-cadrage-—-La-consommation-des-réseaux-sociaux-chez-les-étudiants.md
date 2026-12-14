@@ -48,14 +48,8 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 **Limites dans le projet :**
  
 1. **Données auto-déclarées** : sommeil, usage, santé mentale et « addiction » sont déclarés, donc sujets aux biais de mémoire et de désirabilité sociale.
-2. **Corrélation ≠ causalité** : les corrélations sont très fortes (ex. ≈ −0,95 entre `Mental_Health_Score` et `Addicted_Score`, ≈ +0,83 entre usage et `Addicted_Score`). Ces valeurs sont inhabituellement élevées pour des données d'enquête : nous devons présenter ces résultats comme des **associations observées dans cet échantillon**, sans affirmer d'effet causal, et nous interroger sur la méthode de collecte (échantillon possiblement construit ou lissé).
-3. **Échantillon déséquilibré** :
-   - `Academic_Level` : 27 lycéens seulement (contre 353 en licence et 325 en master) ;
-   - `Country` : 110 pays mais **79 pays avec moins de 5 étudiants** ; seuls l'Inde (53), les États-Unis (40) et le Canada (34) dépassent 30 ;
-   - `Most_Used_Platform` : YouTube (10), VKontakte, LINE, KakaoTalk (12 chacune) ont de très petits effectifs, face à Instagram (249) et TikTok (154).
-4. **Variables à faible granularité** : `Mental_Health_Score` et `Addicted_Score` sont des entiers sur des échelles courtes (dont la définition exacte, sens et échelle, est à confirmer auprès de la source) ; `Affects_Academic_Performance` est binaire.
-5. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
-6. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
+2. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
+3. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
  
 ## 3.2 Sources complémentaires : nos propres données et celles de nos proches
  
@@ -90,17 +84,15 @@ Nous souhaitons **collecter nos propres données personnelles ainsi que celles d
  
 | # | Travail | Points forts | Ce qui peut être amélioré |
 |---|---------|--------------|----------------------------|
-| 1 | **Students Social Media Usage Dashboard** (Tableau Public, Snehitha Mekhala) — [lien](https://public.tableau.com/app/profile/snehitha.mekhala/viz/StudentsSocialMediaUsageDashboard/SOCIALMEDIAUSAGE) | Tableau de bord centré sur l'usage des réseaux sociaux chez les étudiants, sur un sujet identique au nôtre ; format dashboard familier pour le public visé ; filtres interactifs propres à Tableau | *[À compléter après examen détaillé par le groupe]* Pistes à vérifier : explication des limites de l'échantillon, mise en avant d'un seuil d'usage, lecture guidée pour un public non expert, accessibilité des couleurs |
-| 2 | **Student Social Media Usage, Academic Performance, Sleep and Stress Analysis** (Tableau Public, Karthick V. J.) — [lien](https://public.tableau.com/app/profile/karthick.v.j/viz/StudentSocialMediaUsageAcademicPerformanceSleepandStressAnalysis/Dashboard1) | Met en relation l'usage avec les résultats académiques, le sommeil et le stress, c'est-à-dire des dimensions proches de notre tâche T2 ; approche « analyse » avec plusieurs indicateurs sur un seul tableau de bord | *[À compléter après examen détaillé par le groupe]* Pistes à vérifier : prudence sur la causalité, affichage des effectifs, vues liées entre elles, récit guidé |
+| 1 | **Students Social Media Usage Dashboard** (Tableau Public, Snehitha Mekhala) — [lien](https://public.tableau.com/app/profile/snehitha.mekhala/viz/StudentsSocialMediaUsageDashboard/SOCIALMEDIAUSAGE) | Tableau de bord centré sur l'usage des réseaux sociaux chez les étudiants, sur un sujet identique au nôtre ; format dashboard familier pour le public visé ; filtres interactifs propres à Tableau |  |
+| 2 | **Student Social Media Usage, Academic Performance, Sleep and Stress Analysis** (Tableau Public, Karthick V. J.) — [lien](https://public.tableau.com/app/profile/karthick.v.j/viz/StudentSocialMediaUsageAcademicPerformanceSleepandStressAnalysis/Dashboard1) | Met en relation l'usage avec les résultats académiques, le sommeil et le stress, c'est-à-dire des dimensions proches de notre tâche T2 ; approche « analyse » avec plusieurs indicateurs sur un seul tableau de bord | |
 | 3 | **Social Media Addiction Dashboard** (application web hébergée sur Posit Connect Cloud) — [lien](https://019ca108-2c5a-f4a9-1093-cdd4a540d77d.share.connect.posit.cloud/) | Reprend explicitement le même jeu de données ; propose des **indicateurs clés** en tête (nombre d'étudiants, usage quotidien moyen, sommeil moyen, score d'addiction moyen), des graphiques sur la plateforme, le niveau d'études par genre, l'addiction face à la santé mentale et au sommeil, le **score moyen par pays**, avec filtres et table des données filtrées ; **avertit** que le jeu est petit et non représentatif et que les effectifs par pays sont minimes | Se limite surtout à des **moyennes** (le score par pays masque les effectifs très faibles malgré l'avertissement) ; pas de **seuil d'usage** mis en évidence ; peu de narration pour guider un public non expert ; peu de liaison visuelle entre les vues (brushing) |
  
 ## 5. Organisation du groupe
- 
-> *À adapter avec les noms et les choix réels du groupe.*
- 
+  
 ### 5.1 Moyens de communication
  
-- **Messagerie instantanée** : *[Discord / WhatsApp / Teams]* pour les échanges quotidiens.
+- **Messagerie instantanée** : Discord
 - **Issue tracker du dépôt GitHub** : une *issue* par tâche, avec étiquettes (`design`, `D3`, `data`, `doc`), assignation et jalons.
 - **Wiki du dépôt** : documentation, décisions de conception, compte rendu de réunions.
 - **Pull requests** avec relecture par au moins un autre membre avant fusion dans `main`.
@@ -115,7 +107,6 @@ Nous souhaitons **collecter nos propres données personnelles ainsi que celles d
 | Semaine 4 | Récit guidé, accessibilité, tests utilisateurs informels, corrections après le *peer-review* |
 | Dernière semaine | Finalisation, documentation, répétition de la soutenance |
  
-*Rythme proposé : 1 session de groupe de 2 h par semaine + points de synchronisation courts en ligne.*
  
 ### 5.3 Répartition des rôles
  
@@ -123,10 +114,10 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
  
 | Rôle (référent) | Responsabilités principales | Membre |
 |-----------------|----------------------------|--------|
-| **Design / UX** | Maquettes, palette, hiérarchie visuelle, accessibilité | *[nom]* |
-| **Développement D3** | Architecture du code, composants de graphiques, interactions | *[nom]* |
-| **Nettoyage et préparation des données** | Contrôle qualité, regroupements, dictionnaire de données, jointure GeoJSON | *[nom]* |
-| **Documentation et coordination** | Wiki, suivi des issues, comptes rendus, préparation du peer-review et de la soutenance | *[nom]* |
+| **Design / UX** | Maquettes, palette, hiérarchie visuelle, accessibilité | DJALIL |
+| **Développement D3** | Architecture du code, composants de graphiques, interactions | LINA |
+| **Nettoyage et préparation des données** | Contrôle qualité, regroupements, dictionnaire de données, jointure GeoJSON | AISSAM |
+| **Documentation et coordination** | Wiki, suivi des issues, comptes rendus, préparation du peer-review et de la soutenance | ALL |
  
 ---
  
@@ -134,7 +125,7 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
  
 
  
-### Choix technique provisoire (à valider)
+### Choix technique provisoire 
  
 - **D3.js** (v7) pour les graphiques et interactions ; **HTML/CSS/JavaScript** simple, sans framework lourd.
 - Données chargées via `d3.csv` après un script de préparation (regroupements, dictionnaire de données).
