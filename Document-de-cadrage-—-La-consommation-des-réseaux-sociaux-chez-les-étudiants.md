@@ -21,14 +21,22 @@ Notre visualisation s'adresse principalement aux étudiants souhaitant mieux com
 Elle peut également intéresser les enseignants, les associations étudiantes et les services universitaires de prévention et de santé, qui souhaitent mieux comprendre les usages numériques des étudiants.
 
 Le public visé n'étant pas nécessairement expert en informatique ou en statistiques, nous souhaitons proposer des visualisations simples à comprendre et à manipuler.
- 
+  
 ### Trois tâches précises
- 
-| # | Tâche | Type de tâche (taxonomie dataviz) | Question à laquelle on répond |
-|---|-------|-----------------------------------|-------------------------------|
-| **T1** | **Comparer les plateformes** et identifier celles associées au score d'addiction et au temps d'usage les plus élevés | Comparer / classer | « Quelle plateforme principale est associée aux scores d'addiction les plus forts ? » |
-| **T2** | **Repérer à partir de quel volume d'usage quotidien** le sommeil, la santé mentale et l'impact académique déclaré se dégradent | Identifier une tendance / un seuil, corréler | « Au-delà de combien d'heures par jour observe-t-on une chute du sommeil ou une hausse de l'impact académique ? » |
-| **T3** | **Identifier les profils les plus touchés** (niveau d'études, genre, statut relationnel, pays/région) en filtrant et en croisant les variables | Filtrer / segmenter / explorer | « Quels profils déclarent le plus d'impact sur leurs études, ou le plus de conflits liés aux réseaux ? » |
+
+| **#** | **Tâche** | **Type de tâche (taxonomie dataviz)** | **Question à laquelle on répond** |
+|-------|-----------|--------------------------------------|-----------------------------------|
+| **T1** | **Explorer et comparer les habitudes de consommation des réseaux sociaux** selon les plateformes et les profils des étudiants | Comparer / classer / explorer | Quels réseaux sociaux les étudiants utilisent-ils le plus et comment leur consommation varie-t-elle selon leur profil ? |
+| **T2** | **Analyser la place des réseaux sociaux dans les usages numériques globaux des étudiants** | Comparer / caractériser une distribution | Quelle place occupent les réseaux sociaux dans le temps d'écran global des étudiants ? |
+| **T3** | **Explorer les relations entre les usages numériques et la vie quotidienne des étudiants**, notamment le sommeil, le bien-être et la productivité | Corréler / identifier des tendances | Quels liens peut-on observer entre les habitudes numériques des étudiants, leur sommeil, leur bien-être et leurs études ? |
+
+### Pourquoi ces tâches ?
+
+- Elles permettent de comprendre les habitudes de consommation des étudiants et d'identifier les différences selon les plateformes et les profils.
+- Elles permettent de replacer la consommation des réseaux sociaux dans le contexte global des usages numériques des étudiants.
+- Elles permettent d'explorer les relations entre les habitudes numériques et différents aspects de la vie étudiante, sans supposer de lien de causalité.
+- Elles exploitent la complémentarité de nos trois sources de données : le jeu de données sur les réseaux sociaux, celui sur les usages numériques globaux et les données issues de notre questionnaire.
+- Elles couvrent différentes tâches de visualisation (comparaison, exploration, identification de tendances et de corrélations), ce qui permet de proposer des représentations visuelles et des interactions variées.
  
 ### Pourquoi ces tâches ?
  
