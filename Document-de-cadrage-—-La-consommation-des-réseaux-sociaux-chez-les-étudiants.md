@@ -2,7 +2,10 @@ Projet de data visualisation — Groupe : 07 — Membres : Abed Abdeljalil wassi
  
 ## 1. Quel est le problème abordé / à quel besoin répondez-vous ?
  
-Les réseaux sociaux occupent une part importante du quotidien des étudiants : dans notre jeu de données, la moyenne est d'environ **4,9 h par jour**, avec des valeurs allant de 1,5 h à 8,5 h. Les enquêtes et les médias évoquent souvent un lien entre cet usage et le sommeil, la santé mentale, les relations ou les résultats académiques, mais ces liens sont rarement présentés de façon **explorable** : on lit des moyennes ou des corrélations globales, sans pouvoir voir *à partir de quel niveau d'usage* les effets déclarés apparaissent, ni *pour quels profils* (plateforme, niveau d'études, pays) ils sont les plus marqués.
+Les réseaux sociaux occupent une place importante dans le quotidien des étudiants. Ils sont utilisés pour communiquer, se divertir, s'informer ou encore apprendre. Cependant, les habitudes de consommation peuvent varier selon les profils, les plateformes utilisées et les périodes de l'année.
+Il est également intéressant de comprendre les liens entre cette consommation et différents aspects de la vie étudiante, notamment le sommeil, le bien-être, la concentration et les études.
+
+Notre projet vise à proposer une visualisation interactive permettant d'explorer les habitudes de consommation des réseaux sociaux chez les étudiants, de comparer différents profils et d'observer les liens entre cette consommation et leur vie quotidienne.
  
 Notre projet répond au besoin de **rendre lisible et interactif le lien entre intensité d'usage des réseaux sociaux et bien-être déclaré des étudiants**, afin de permettre à un public non expert de se faire une idée précise, nuancée et appuyée sur les données, plutôt que sur des idées reçues.
  
@@ -13,8 +16,11 @@ Question directrice : **« Comment l'usage quotidien des réseaux sociaux se rel
 ## 2. À qui s'adresse la visualisation, quelles tâches seront effectuées ?
  
 ### Public cible principal
- 
-Les **étudiants et les acteurs de la vie étudiante** (services de santé universitaire, associations étudiantes, enseignants, équipes de prévention) : des personnes **non expertes en statistiques**, qui veulent comprendre et comparer, pas exécuter des modèles. Public secondaire : le grand public et les journalistes.
+Notre visualisation s'adresse principalement aux étudiants souhaitant mieux comprendre leurs habitudes de consommation des réseaux sociaux et les comparer à celles d'autres étudiants.
+
+Elle peut également intéresser les enseignants, les associations étudiantes et les services universitaires de prévention et de santé, qui souhaitent mieux comprendre les usages numériques des étudiants.
+
+Le public visé n'étant pas nécessairement expert en informatique ou en statistiques, nous souhaitons proposer des visualisations simples à comprendre et à manipuler.
  
 ### Trois tâches précises
  
@@ -51,7 +57,32 @@ Les **étudiants et les acteurs de la vie étudiante** (services de santé unive
 2. **Pas de dimension temporelle** : photographie à un instant donné, aucune évolution possible.
 3. **Pas d'information sur les effectifs de départ** (représentativité, mode de recrutement) : on ne peut pas généraliser à « tous les étudiants ».
  
-## 3.2 Sources complémentaires : 
+### 3.2 Source complémentaire : Student Productivity and Digital Distraction Dataset
+
+[Accéder au dataset sur Kaggle](https://www.kaggle.com/datasets/sehaj1104/student-productivity-and-digital-distraction-dataset)
+
+| Élément | Détail |
+|---------|--------|
+| **Contenu** | 20 000 observations sur les habitudes numériques des étudiants, leur mode de vie et leur productivité |
+| **Variables principales** | Temps d'écran, habitudes numériques, mode de vie et productivité |
+| **Intérêt principal** | Étudier la présence numérique globale des étudiants afin de mieux comprendre la place qu'occupent les réseaux sociaux dans l'ensemble de leurs usages numériques |
+| **Complémentarité avec le jeu principal** | Comparer la consommation des réseaux sociaux aux usages numériques globaux des étudiants et explorer les liens entre le temps d'écran, les distractions numériques et la productivité |
+| **Limites identifiées** | Voir ci-dessous |
+
+**Limites dans le projet :**
+
+1. **Différences entre les échantillons** : les deux jeux de données ne concernent pas nécessairement les mêmes profils d'étudiants.
+2. **Différences dans les méthodes de collecte** : les indicateurs, les définitions et les unités de mesure peuvent varier entre les sources.
+3. **Représentativité** : les observations ne sont pas nécessairement représentatives de l'ensemble de la population étudiante.
+
+**Comparaison avec le jeu principal :**
+
+- Harmonisation des variables communes et des unités de mesure.
+- Comparaison du temps consacré aux réseaux sociaux avec le temps consacré à l'ensemble des usages numériques.
+- Exploitation séparée des variables spécifiques à chaque jeu de données à travers des visualisations complémentaires.
+- Distinction systématique des sources dans les visualisations.
+
+## 3.3 Sources complémentaires : 
  
 Nous souhaitons **collecter nos propres données personnelles ainsi que celles de nos amis**, en reprenant la structure du jeu principal (mêmes variables, mêmes échelles) afin de pouvoir les **comparer et les fusionner** avec `SSMAddiction.csv`.
  
@@ -69,7 +100,7 @@ Nous souhaitons **collecter nos propres données personnelles ainsi que celles d
  
 **Autres sources de contexte (optionnelles) :** contours géographiques des pays (GeoJSON / TopoJSON, ex. Natural Earth) pour la carte D3, avec jointure sur le code ISO ; harmonisation des noms de pays (« USA », « UK »…).
  
-### 3.3 Fusion et plan de secours
+### 3.4 Fusion et plan de secours
  
 - **Fusion** : avec nos données collectées (colonne `Source` pour les distinguer) et avec les contours géographiques (jointure sur le code ISO du pays).
 - **Si la collecte auprès de nos proches est insuffisante** (trop peu de réponses) ou jugée inexploitable : on la présente comme une **comparaison qualitative limitée** (ou on l'écarte) et le projet repose sur le jeu principal seul.
