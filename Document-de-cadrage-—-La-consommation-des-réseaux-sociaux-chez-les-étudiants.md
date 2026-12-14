@@ -30,13 +30,6 @@ Le public visé n'étant pas nécessairement expert en informatique ou en statis
 | **T2** | **Analyser la place des réseaux sociaux dans les usages numériques globaux des étudiants** | Comparer / caractériser une distribution | Quelle place occupent les réseaux sociaux dans le temps d'écran global des étudiants ? |
 | **T3** | **Explorer les relations entre les usages numériques et la vie quotidienne des étudiants**, notamment le sommeil, le bien-être et la productivité | Corréler / identifier des tendances | Quels liens peut-on observer entre les habitudes numériques des étudiants, leur sommeil, leur bien-être et leurs études ? |
 
-### Pourquoi ces tâches ?
-
-- Elles permettent de comprendre les habitudes de consommation des étudiants et d'identifier les différences selon les plateformes et les profils.
-- Elles permettent de replacer la consommation des réseaux sociaux dans le contexte global des usages numériques des étudiants.
-- Elles permettent d'explorer les relations entre les habitudes numériques et différents aspects de la vie étudiante, sans supposer de lien de causalité.
-- Elles exploitent la complémentarité de nos trois sources de données : le jeu de données sur les réseaux sociaux, celui sur les usages numériques globaux et les données issues de notre questionnaire.
-- Elles couvrent différentes tâches de visualisation (comparaison, exploration, identification de tendances et de corrélations), ce qui permet de proposer des représentations visuelles et des interactions variées.
  
 ### Pourquoi ces tâches ?
  
