@@ -153,7 +153,8 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
 ---
  
 ## 6. Esquisses initiales
-L'idée est de construire un tableau de bord composé de trois vues principales, chacune correspondant à une tâche définie dans votre cahier des charges.
+L'idée est de construire un tableau de bord composé de trois vues principales.
+
 <img width="1536" height="1061" alt="Equisse" src="https://github.com/user-attachments/assets/c7905a9a-3705-4149-ad60-6e6c84c67128" />
 
 
