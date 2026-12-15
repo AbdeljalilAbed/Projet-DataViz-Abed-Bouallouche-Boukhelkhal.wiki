@@ -157,6 +157,8 @@ Les rôles ne sont pas exclusifs : **chaque membre contribue au code et à la co
 L'idée est de construire un tableau de bord composé de trois vues principales.
 
 <img width="1536" height="1061" alt="Equisse" src="https://github.com/user-attachments/assets/c7905a9a-3705-4149-ad60-6e6c84c67128" />
+<img width="2048" height="3264" alt="CamScanner 14-12-2026 23 26_1" src="https://github.com/user-attachments/assets/45ed3373-7fb5-4c81-832b-df2f3c9b7360" />
+<img width="1912" height="2856" alt="CamScanner 14-12-2026 23 26_2" src="https://github.com/user-attachments/assets/db12fc0a-715a-4757-b756-f4f45febdf90" />
 
 
 ## Description des trois vues
