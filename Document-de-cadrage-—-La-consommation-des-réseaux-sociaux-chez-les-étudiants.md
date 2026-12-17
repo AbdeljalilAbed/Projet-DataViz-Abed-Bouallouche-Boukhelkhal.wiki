@@ -163,50 +163,76 @@ L'idée est de construire un tableau de bord composé de trois vues principales.
 </p>
 
 
-## Description des trois vues
+## Description des différentes parties
 
-### Vue 1 — Quelle plateforme ?
+Le dashboard est organisé en **quatre grandes parties complémentaires**, chacune répondant à un objectif précis d'exploration des données. Cette organisation permet de guider progressivement l'utilisateur : comprendre les données, comparer les habitudes d'utilisation, explorer les associations avec le bien-être et identifier les différences entre les profils étudiants.
 
-**T1 · Comparer / Classer**
+### Partie 1 — Vue générale : comprendre les données
 
-Cette première vue permet de comparer les différentes plateformes sociales et d'identifier celles qui présentent les scores moyens d'addiction les plus élevés.
+**Objectif :** offrir une première vision globale de l'échantillon et présenter les principales caractéristiques des étudiants interrogés.
 
-- Graphique en barres horizontales.
-- Classement des plateformes selon le score moyen d'addiction.
-- Indicateur complémentaire : temps quotidien moyen.
-- Affichage de l'effectif `n` pour chaque plateforme.
-- Regroupement des plateformes ayant peu d'observations dans la catégorie « Autres ».
+Cette partie constitue le point d'entrée du dashboard. Elle permet de découvrir rapidement les indicateurs essentiels et de comprendre la composition du jeu de données avant de passer aux analyses détaillées.
 
-**Interaction :** cliquer sur une plateforme pour filtrer les deux autres visualisations et explorer les résultats correspondants.
+**Interactions :**
 
-### Vue 2 — À partir de combien d'heures ?
+- Survol des indicateurs pour afficher des informations complémentaires.
+- Affichage des valeurs exactes et des effectifs.
+- Possibilité de sélectionner une catégorie pour accéder à son exploration détaillée.
 
-**T2 · Identifier une tendance**
+### Partie 2 — Usage des réseaux sociaux : comparer les habitudes
 
-Cette deuxième vue cherche à identifier les associations entre le temps quotidien passé sur les réseaux sociaux, la qualité du sommeil et l'impact académique déclaré.
+**Objectif :** comparer les comportements d'utilisation et identifier les différences entre les plateformes sociales.
 
-- Graphique combiné :
-  - Courbe : sommeil moyen selon les heures d'utilisation.
-  - Barres : pourcentage d'étudiants déclarant un impact académique.
-- Tranches d'utilisation : ≤ 2 h, 2–3 h, 3–4 h, 4–5 h et plus de 5 h.
-- Infobulles présentant les valeurs exactes et les effectifs.
+Cette partie cherche à comprendre quelles plateformes sont les plus utilisées, comment les habitudes varient selon les étudiants et quelles différences existent en matière d'intensité d'utilisation.
 
-**Interaction :** sélectionner une tranche horaire pour explorer les profils concernés et actualiser les autres visualisations.
+**Interactions :**
 
-### Vue 3 — Quels profils ?
+- Sélection d'une plateforme pour filtrer les données.
+- Affichage des valeurs exactes et des effectifs au survol.
+- Possibilité de comparer plusieurs plateformes.
+- Mise à jour des résultats selon les sélections effectuées.
 
-**T3 · Filtrer / Segmenter**
+### Partie 3 — Bien-être étudiant : explorer les associations
 
-Cette troisième vue permet d'identifier les différences entre les profils d'étudiants en fonction de leurs caractéristiques démographiques et sociales.
+**Objectif :** étudier les associations observées entre le temps passé sur les réseaux sociaux, le sommeil, la santé mentale et les performances académiques déclarées.
 
-- Heatmap croisant le niveau d'études et le genre.
-- Indicateurs : score moyen d'addiction et nombre moyen de conflits.
-- Filtres : pays/région, niveau d'études, genre et statut relationnel.
+Cette partie permet d'explorer les tendances présentes dans les données et de mieux comprendre comment les différents indicateurs évoluent ensemble.
 
-**Interaction :** sélectionner une catégorie pour comparer les différents profils et observer les variations des indicateurs.
+**Interactions :**
 
- 
- 
+- Sélection d'une catégorie ou d'une tranche d'utilisation pour explorer les observations correspondantes.
+- Filtres par plateforme et profil étudiant.
+- Affichage des informations détaillées au survol.
+- Actualisation des résultats en fonction des sélections.
+
+### Partie 4 — Profils étudiants : identifier les différences
+
+**Objectif :** explorer les différences entre les groupes d'étudiants selon leurs caractéristiques démographiques et sociales.
+
+Cette partie permet de comparer les habitudes et les indicateurs de bien-être en fonction du genre, du niveau d'études, du pays ou de la région et du statut relationnel.
+
+**Interactions :**
+
+- Filtres par pays ou région, niveau d'études, genre et statut relationnel.
+- Sélection d'un groupe pour comparer les différents profils.
+- Affichage des effectifs et des indicateurs associés.
+- Actualisation des résultats selon les critères sélectionnés.
+
+---
+
+### Organisation générale et interactions du dashboard
+
+Les quatre parties sont accessibles depuis une navigation principale permettant de passer facilement d'une section à l'autre.
+
+Les interactions sont conçues pour relier les différentes parties entre elles : une sélection dans une section peut actualiser les informations affichées dans les autres sections concernées, afin de permettre une exploration progressive et cohérente des données.
+
+| Partie | Objectif principal |
+|---|---|
+| Vue générale | Comprendre les données |
+| Usage des réseaux | Comparer les habitudes |
+| Bien-être étudiant | Explorer les associations |
+| Profils étudiants | Identifier les différences |
+
 
  
 ### Choix technique provisoire 
