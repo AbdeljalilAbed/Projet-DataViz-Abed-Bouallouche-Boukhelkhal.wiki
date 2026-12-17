@@ -9,7 +9,7 @@
 - Aissam Eddine Boukhelkhal
 
 **Technologies :** D3.js, HTML, CSS, JavaScript  
-**Dépôt GitHub :** [[Lien]](https://github.com/AbdeljalilAbed/Projet-DataViz-Abed-Bouallouche-Boukhelkhal.git)
+**Dépôt GitHub :** [Lien](https://github.com/AbdeljalilAbed/Projet-DataViz-Abed-Bouallouche-Boukhelkhal.git)
 
 **Dernière mise à jour :** 17/12/2026
 
@@ -55,7 +55,7 @@ Cette section permet de suivre les principales échéances imposées dans le cad
 | 13/11 matin | Lancement du projet | [x ] | |
 | 13/11 matin | Constitution des groupes | [x ] | |
 | 01/12 | Sujet choisi et validé | [x ] | Sujet : Social Media Addiction & Student Well-being |
-| 01/12 | Dépôt GitHub du projet en place | [x ] | Lien : https://github.com/AbdeljalilAbed/Projet-DataViz-Abed-Bouallouche-Boukhelkhal.git|
+| 01/12 | Dépôt GitHub du projet en place | [x ] | [Lien](https://github.com/AbdeljalilAbed/Projet-DataViz-Abed-Bouallouche-Boukhelkhal.git)|
 | 08/12 | Document de cadrage du projet | [ x] | |
 | 15/12 | Séance banalisée et retours | [ ] | |
 | 06/01 | Séance banalisée et retours | [ ] | |
